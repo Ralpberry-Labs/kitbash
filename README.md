@@ -5,10 +5,10 @@
 **An open-source, Figma-style canvas for building real UI with Tailwind components.**
 Drag in 180+ components, move and resize anything, then export clean HTML, React or Vue.
 
-[**Open the editor →**](https://alps-is-core.github.io/kitbash/)
+[**Open the editor →**](https://ralpberry-labs.github.io/kitbash/)
 
-[![CI](https://github.com/Alps-is-Core/kitbash/actions/workflows/ci.yml/badge.svg)](https://github.com/Alps-is-Core/kitbash/actions/workflows/ci.yml)
-[![Deploy](https://github.com/Alps-is-Core/kitbash/actions/workflows/pages.yml/badge.svg)](https://github.com/Alps-is-Core/kitbash/actions/workflows/pages.yml)
+[![CI](https://github.com/Ralpberry-Labs/kitbash/actions/workflows/ci.yml/badge.svg)](https://github.com/Ralpberry-Labs/kitbash/actions/workflows/ci.yml)
+[![Deploy](https://github.com/Ralpberry-Labs/kitbash/actions/workflows/pages.yml/badge.svg)](https://github.com/Ralpberry-Labs/kitbash/actions/workflows/pages.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3546d8.svg)](LICENSE)
 ![No build step](https://img.shields.io/badge/build_step-none-0d9488.svg)
 
@@ -77,7 +77,7 @@ Design tools draw pictures of UI. Page builders lock you into their runtime. Kit
 No dependencies. Node 18+ only for the dev server and tests.
 
 ```bash
-git clone https://github.com/Alps-is-Core/kitbash.git
+git clone https://github.com/Ralpberry-Labs/kitbash.git
 cd kitbash
 npm run dev      # http://localhost:5173
 npm test         # validates the component library

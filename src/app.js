@@ -1512,7 +1512,7 @@ function mainMenu() {
     ['Import HTML…', 'importHtml'], ['Place image…', 'placeImage', '⇧' + modKey + 'K'], ['Export code…', 'code'], '-',
     ['Toggle frame grid', 'grid'], ['Zoom to fit', 'zoomFit', '⇧1'], ['Preview', 'preview', '⌥' + modKey + 'P'], ['Keyboard shortcuts', 'keys', '?'], '-',
     [clearArmed ? 'Click again to clear this page' : 'Clear page…', () => clearPage(), '', false, clearArmed ? 'armed' : '', !clearArmed],
-    '-', ['View source on GitHub', () => window.open('https://github.com/Alps-is-Core/kitbash', '_blank', 'noopener')],
+    '-', ['View source on GitHub', () => window.open('https://github.com/Ralpberry-Labs/kitbash', '_blank', 'noopener')],
   ]);
 }
 function clearPage() {

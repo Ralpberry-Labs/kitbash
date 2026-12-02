@@ -5,9 +5,9 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "homepage": "https://alps-is-core.github.io/kitbash/",
-  "repository": { "type": "git", "url": "https://github.com/Alps-is-Core/kitbash.git" },
-  "bugs": { "url": "https://github.com/Alps-is-Core/kitbash/issues" },
+  "homepage": "https://ralpberry-labs.github.io/kitbash/",
+  "repository": { "type": "git", "url": "https://github.com/Ralpberry-Labs/kitbash.git" },
+  "bugs": { "url": "https://github.com/Ralpberry-Labs/kitbash/issues" },
   "keywords": ["ui-builder", "page-builder", "drag-and-drop", "tailwindcss", "shadcn", "no-code", "design-tool", "figma"],
   "engines": { "node": ">=18" },
   "scripts": {

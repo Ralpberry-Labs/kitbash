@@ -5,7 +5,7 @@ Thanks for helping. Kitbash has no build step, so getting started takes a minute
 ## Setup
 
 ```bash
-git clone https://github.com/Alps-is-Core/kitbash.git
+git clone https://github.com/Ralpberry-Labs/kitbash.git
 cd kitbash
 npm run dev     # http://localhost:5173
 ```
